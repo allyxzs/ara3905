@@ -1,0 +1,10 @@
+name: ara3905
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Goal Jar Planner — financial planner for savings & goals with adjustable goals, deadlines and priorities (ARA 3905, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3905:
+    main: src/main.cr
