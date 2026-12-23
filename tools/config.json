@@ -1,0 +1,33 @@
+{
+ "n": 3905,
+ "name": "Goal Jar Planner",
+ "function": "financial planner for savings & goals with adjustable goals, deadlines and priorities",
+ "palette": "#38bdf8",
+ "layout": "pilltop",
+ "port": 39050,
+ "defaults": [
+  12000.0,
+  2000.0,
+  600.0,
+  18.0
+ ],
+ "result": [
+  10000.0,
+  555.56,
+  12800.0,
+  16.67
+ ],
+ "inputs": [
+  "Goal amount",
+  "Already set aside",
+  "Monthly contribution",
+  "Months until the deadline"
+ ],
+ "outputs": [
+  "Still to set aside",
+  "Monthly amount needed",
+  "Projected at deadline (current pace)",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"38\" cy=\"38\" r=\"16\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"9\"/><circle cx=\"82\" cy=\"82\" r=\"16\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"9\"/><path d=\"M88 22 L32 98\" stroke=\"#38bdf8\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>"
+}
